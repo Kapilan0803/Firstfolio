@@ -1,0 +1,15 @@
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Generated data, local settings and user documents
+__pycache__/
+node_modules/
+.env
+.env.*
+*.pdf
+*.docx
+samples/
+backups/
+.openai/
